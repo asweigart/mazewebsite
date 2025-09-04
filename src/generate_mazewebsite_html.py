@@ -1,5 +1,3 @@
-import os, sys, pprint
-
 text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully at '
     'the bronze doors, trying to choose. The uncertainty of visitors is one of '
     'my little pleasures.</p><p>“It’s easy to get lost,” I said helpfully. '
@@ -70,7 +68,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
     'it.”</p><p>“Take what?” they wanted to know.</p><p>“Isn’t it '
     'obvious?”</p><p>Taking a vote among themselves they went on to...</p>',
  9: '<p>...what appeared to be an old storeroom. Dust obscured a damaged '
-    'paineting making it hard to understand just what the artist had '
+    'painting making it hard to understand just what the artist had '
     'intended.</p><p>“This could be a trick of some sort,” one said. “We might '
     'be going around in circles.”</p><p>“I don’t think so,” said the '
     'thoughtful one. “I think we’re supposed to think it’s a trick...that’s '
@@ -105,7 +103,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
  13: '<p>...room number 13.</p><p>They weren’t really comfortable here and I '
      'knew why.</p><p>“No, no,” they said. “We’re not all '
      'superstitious.”</p><p>“Only some of you, then?”</p><p>They were worried '
-     'it might be Friday. Well it’s true that is was closer to the end of the '
+     'it might be Friday. Well it’s true that it was closer to the end of the '
      'week than they realized. It takes a great deal of experience, certainly '
      'more than they possessed, to understand how time works in the Maze. The '
      'clock thought it was six in the evening.</p><p>Quickly moving on we came '
@@ -146,7 +144,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
      'obvious here. If you think of the Maze as a machine, confusion is its '
      'product, and the machine was hard at work.</p><p>Ignoring my good advice '
      'they hurried into...</p>',
- 18: '<p>... a much warmer room. Shadows danced across the floor to fire’s '
+ 18: '<p>... a much warmer room. Shadows danced across the floor to the fire’s '
      'music.</p><p>“Someone’s lost his hat.”</p><p>“Are you sure it’s the hat '
      'that is lost?” I asked reasonably enough. No one would answer '
      'me.</p><p>Ducking behind a curtain and hurrying down a passageway we '
@@ -190,7 +188,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
      'and they realized they had found the door they had been seeking for so '
      'long, the entrance to...</p>',
  24: '<p>...a place of unlimited darkness.</p><p>“Where are the doors?” they '
-     'asked nerviously. “We can’t see any doors...”</p><p>“Be careful where '
+     'asked nervously. “We can’t see any doors...”</p><p>“Be careful where '
      'you step!” said a cold voice. “This spot is taken.” Dozens of eyes '
      'blinked at us in the Stygian gloom.</p><p>By the time my uncertain '
      'visitors turned to ask me what to do I was already far '
@@ -228,8 +226,8 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
      'look of that hole in the floor.</p><p>“Too dark down there!” they cried. '
      '“Who knows what’s at the bottom.” They looked at me '
      'again.</p><p>“Probably a room of some kind,” I volunteered quickly. “But '
-     'you what I say about appearances.” It would have been a relief to get '
-     'outside for a while.</p><p>They wanted to know if they had been here '
+     'you know what I say about appearances.” It would have been a relief to '
+     'get outside for a while.</p><p>They wanted to know if they had been here '
      'before.... How could I answer that?</p><p>“I have the strangest feeling '
      'of déjà vu,” said one who, bolder than the rest, led us into...</p>',
  29: '<p>...a much smaller room.</p><p>A person with a white staff turned to '
@@ -318,7 +316,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
      'when there was a rattling sound and one of the doors was shaken from the '
      'other side.</p><p>They all stopped talking and moved closer together. '
      'They soon agreed on a direction and we departed for...</p>',
- 38: '<p>...a narrow space where one wall boasted half-finished carving and '
+ 38: '<p>...a narrow space where one wall boasted half-finished carvings and '
      'another some sort of carnival poster. There was a little confusion as we '
      'made our entrance but we soon sorted ourselves out.</p><p>It was '
      'impossible to climb up the slippery slide and another door wouldn’t open '
@@ -355,7 +353,7 @@ text = {1: '<p>. . . the entrance hall of the Maze.</p><p>They looked carefully 
  43: '<p>...a great hall dominated by the entrance to room 22. The face over '
      'the door had a sly look.</p><p>“Is it good or bad to have only two '
      'choices?” they wanted to know.</p><p>It was, predictably enough, neither '
-     '“good” not “bad.” These people just didn’t know how to phrase a '
+     '“good” nor “bad.” These people just didn’t know how to phrase a '
      'meaningful question. You have to be very particular in this '
      'House.</p><p>We went on to...</p>',
  44: '<p>...a courtyard of palms and statues. The trees waved to each other in '
